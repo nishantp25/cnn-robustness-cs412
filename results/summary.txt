@@ -1,0 +1,74 @@
+AUTOMATIC RESULTS SUMMARY
+Improving CNN Robustness to Common Image Corruptions Using Data Augmentation
+==============================================================================
+All numbers below are computed from results/tables/comparison.csv and
+results/tables/per_class_summary.csv (CIFAR-10 test set, 10000 images per condition).
+Accuracy is in percent; 'pp' = percentage points; 'drop' = clean accuracy
+minus corrupted accuracy for the SAME model.
+
+0. Clean test accuracy
+   Baseline CNN : 74.16%
+   Augmented CNN: 77.98%
+
+1. Which corruption hurt the baseline model most?
+   Single condition: Low contrast (strong, x0.3) -> 29.97% (drop of 44.19 pp from clean).
+   Averaged over its 3 severities: Low contrast (mean drop 23.57 pp).
+   Ranking by mean drop: Low contrast 23.6, Gaussian blur 19.9, Gaussian noise 15.8, Darker 11.0, Rotation 10.0, Brighter 8.9
+
+2. Which corruption hurt the augmented model most?
+   Single condition: Low contrast (strong, x0.3) -> 32.77% (drop of 45.21 pp from clean).
+   Averaged over its 3 severities: Low contrast (mean drop 21.27 pp).
+   Ranking by mean drop: Low contrast 21.3, Gaussian blur 18.0, Gaussian noise 10.2, Rotation 8.1, Darker 6.9, Brighter 4.2
+
+3. Did increased severity lower accuracy?
+   Gaussian noise  Baseline : 74.2 -> 70.7 -> 59.3 -> 45.3   (decreases every step)
+   Gaussian noise  Augmented: 78.0 -> 77.2 -> 70.2 -> 56.0   (decreases every step)
+   Gaussian blur   Baseline : 74.2 -> 72.2 -> 54.1 -> 36.4   (decreases every step)
+   Gaussian blur   Augmented: 78.0 -> 77.6 -> 62.4 -> 39.9   (decreases every step)
+   Rotation        Baseline : 74.2 -> 72.2 -> 68.2 -> 52.0   (decreases every step)
+   Rotation        Augmented: 78.0 -> 77.3 -> 74.2 -> 58.3   (decreases every step)
+   Darker          Baseline : 74.2 -> 73.5 -> 66.2 -> 49.8   (decreases every step)
+   Darker          Augmented: 78.0 -> 77.4 -> 73.4 -> 62.5   (decreases every step)
+   Brighter        Baseline : 74.2 -> 73.4 -> 68.2 -> 54.1   (decreases every step)
+   Brighter        Augmented: 78.0 -> 77.7 -> 75.7 -> 68.0   (decreases every step)
+   Low contrast    Baseline : 74.2 -> 68.5 -> 53.3 -> 30.0   (decreases every step)
+   Low contrast    Augmented: 78.0 -> 75.1 -> 62.3 -> 32.8   (decreases every step)
+   (sequence = clean -> mild -> medium -> strong)
+   Overall: yes - for every corruption and both models, each higher severity gave lower (or equal) accuracy.
+
+4. Which corruption benefited most from augmentation?
+   Single condition: Brighter (strong, +0.4): augmented - baseline = +13.95 pp (54.09% -> 68.04%).
+   Averaged by type: Gaussian noise (+9.35 pp).
+   Mean gain by type: Gaussian noise +9.35 pp, Brighter +8.56 pp, Darker +7.96 pp, Low contrast +6.13 pp, Rotation +5.80 pp, Gaussian blur +5.71 pp
+   Smallest gain / largest loss: Low contrast (strong, x0.3) (+2.80 pp).
+
+5. Did augmentation hurt clean accuracy?
+   No. Clean accuracy changed by +3.82 pp (74.16% -> 77.98%).
+
+6. Which classes were most vulnerable?
+   Hardest on CLEAN images (lowest accuracy):
+     baseline : bird 55.9%, cat 56.9%, dog 57.8%
+     augmented: cat 59.2%, deer 63.2%, bird 67.0%
+   Largest average drop under corruption (clean - mean corrupted):
+     baseline : truck 27.4 pp, automobile 24.8 pp, horse 22.5 pp
+     augmented: truck 19.3 pp, horse 18.4 pp, automobile 17.4 pp
+   Classes that gained most from augmentation (mean corrupted accuracy):
+     dog +17.80 pp, automobile +16.36 pp, bird +14.12 pp
+   Cats and dogs: baseline clean accuracy cat 56.9% (rank 2/10 from worst), dog 57.8% (rank 3/10).
+   Confusion matrices for clean data and for 'contrast/strong' are in results/confusion_matrices/.
+
+7. Was the augmented CNN more robust overall?
+   Mean accuracy over all 18 corrupted conditions: baseline 59.29%, augmented 66.54% (+7.25 pp).
+   Augmented was more accurate in 18 of 18 corrupted conditions.
+   Mean drop from each model's own clean accuracy: baseline 14.87 pp, augmented 11.44 pp.
+   Answer: Yes on both measures: higher accuracy on corrupted images AND a smaller drop relative to its own clean accuracy.
+
+Caveats
+   - One training run per model (seed 42) and one fixed corrupted copy of the
+     test set per condition. No statistical significance test was performed,
+     so differences of about 1 pp or less should be treated as inconclusive.
+   - The augmented model was trained with rotation (+/-15 deg), brightness
+     (+/-0.2), contrast (+/-20%) and light noise (sigma 0.03). Those corruptions
+     overlap with its training; blur did not appear in training at all.
+   - Gains on 'unseen' corruptions (blur, and levels beyond the training range)
+     are the fairest evidence of general robustness.

@@ -1,0 +1,191 @@
+condition,severity,parameter,class,baseline_accuracy,augmented_accuracy,difference
+clean,none,-,airplane,78.2,84.2,6.0
+clean,none,-,automobile,83.4,92.4,9.0
+clean,none,-,bird,55.9,67.0,11.1
+clean,none,-,cat,56.9,59.2,2.3
+clean,none,-,deer,69.4,63.2,-6.2
+clean,none,-,dog,57.8,70.8,13.0
+clean,none,-,frog,87.5,86.8,-0.7
+clean,none,-,horse,81.9,85.9,4.0
+clean,none,-,ship,84.1,85.3,1.2
+clean,none,-,truck,86.5,85.0,-1.5
+gaussian_noise,mild,sigma=0.04,airplane,69.1,82.7,13.6
+gaussian_noise,mild,sigma=0.04,automobile,79.3,91.2,11.9
+gaussian_noise,mild,sigma=0.04,bird,47.9,62.2,14.3
+gaussian_noise,mild,sigma=0.04,cat,53.2,57.6,4.4
+gaussian_noise,mild,sigma=0.04,deer,71.1,65.3,-5.8
+gaussian_noise,mild,sigma=0.04,dog,48.5,68.1,19.6
+gaussian_noise,mild,sigma=0.04,frog,90.7,89.6,-1.1
+gaussian_noise,mild,sigma=0.04,horse,77.6,85.4,7.8
+gaussian_noise,mild,sigma=0.04,ship,82.4,84.1,1.7
+gaussian_noise,mild,sigma=0.04,truck,87.0,85.5,-1.5
+gaussian_noise,medium,sigma=0.08,airplane,50.7,76.1,25.4
+gaussian_noise,medium,sigma=0.08,automobile,70.6,88.6,18.0
+gaussian_noise,medium,sigma=0.08,bird,29.2,45.4,16.2
+gaussian_noise,medium,sigma=0.08,cat,43.0,47.5,4.5
+gaussian_noise,medium,sigma=0.08,deer,55.7,56.3,0.6
+gaussian_noise,medium,sigma=0.08,dog,34.5,56.0,21.5
+gaussian_noise,medium,sigma=0.08,frog,95.7,93.5,-2.2
+gaussian_noise,medium,sigma=0.08,horse,63.4,81.4,18.0
+gaussian_noise,medium,sigma=0.08,ship,65.4,71.1,5.7
+gaussian_noise,medium,sigma=0.08,truck,84.5,85.7,1.2
+gaussian_noise,strong,sigma=0.12,airplane,29.6,60.8,31.2
+gaussian_noise,strong,sigma=0.12,automobile,56.9,82.7,25.8
+gaussian_noise,strong,sigma=0.12,bird,17.3,21.2,3.9
+gaussian_noise,strong,sigma=0.12,cat,32.3,28.4,-3.9
+gaussian_noise,strong,sigma=0.12,deer,31.8,33.2,1.4
+gaussian_noise,strong,sigma=0.12,dog,19.4,37.5,18.1
+gaussian_noise,strong,sigma=0.12,frog,97.0,94.4,-2.6
+gaussian_noise,strong,sigma=0.12,horse,47.1,71.6,24.5
+gaussian_noise,strong,sigma=0.12,ship,41.9,44.3,2.4
+gaussian_noise,strong,sigma=0.12,truck,79.4,85.4,6.0
+gaussian_blur,mild,sigma=0.5px,airplane,71.8,81.4,9.6
+gaussian_blur,mild,sigma=0.5px,automobile,77.0,91.0,14.0
+gaussian_blur,mild,sigma=0.5px,bird,58.3,70.7,12.4
+gaussian_blur,mild,sigma=0.5px,cat,61.3,60.6,-0.7
+gaussian_blur,mild,sigma=0.5px,deer,72.1,65.1,-7.0
+gaussian_blur,mild,sigma=0.5px,dog,57.0,72.6,15.6
+gaussian_blur,mild,sigma=0.5px,frog,79.2,81.4,2.2
+gaussian_blur,mild,sigma=0.5px,horse,78.6,81.6,3.0
+gaussian_blur,mild,sigma=0.5px,ship,85.6,88.7,3.1
+gaussian_blur,mild,sigma=0.5px,truck,80.9,82.8,1.9
+gaussian_blur,medium,sigma=1.0px,airplane,48.7,64.3,15.6
+gaussian_blur,medium,sigma=1.0px,automobile,39.1,66.1,27.0
+gaussian_blur,medium,sigma=1.0px,bird,61.1,72.8,11.7
+gaussian_blur,medium,sigma=1.0px,cat,62.0,58.9,-3.1
+gaussian_blur,medium,sigma=1.0px,deer,64.6,55.1,-9.5
+gaussian_blur,medium,sigma=1.0px,dog,43.1,63.8,20.7
+gaussian_blur,medium,sigma=1.0px,frog,44.2,44.9,0.7
+gaussian_blur,medium,sigma=1.0px,horse,52.5,54.6,2.1
+gaussian_blur,medium,sigma=1.0px,ship,85.0,89.3,4.3
+gaussian_blur,medium,sigma=1.0px,truck,40.8,53.9,13.1
+gaussian_blur,strong,sigma=1.5px,airplane,27.5,37.5,10.0
+gaussian_blur,strong,sigma=1.5px,automobile,8.6,14.3,5.7
+gaussian_blur,strong,sigma=1.5px,bird,60.9,67.1,6.2
+gaussian_blur,strong,sigma=1.5px,cat,53.9,61.1,7.2
+gaussian_blur,strong,sigma=1.5px,deer,58.9,36.7,-22.2
+gaussian_blur,strong,sigma=1.5px,dog,23.3,41.2,17.9
+gaussian_blur,strong,sigma=1.5px,frog,19.8,19.0,-0.8
+gaussian_blur,strong,sigma=1.5px,horse,20.4,24.6,4.2
+gaussian_blur,strong,sigma=1.5px,ship,82.7,86.9,4.2
+gaussian_blur,strong,sigma=1.5px,truck,8.0,10.1,2.1
+rotation,mild,5 deg,airplane,72.9,81.9,9.0
+rotation,mild,5 deg,automobile,78.2,91.2,13.0
+rotation,mild,5 deg,bird,57.9,68.8,10.9
+rotation,mild,5 deg,cat,62.8,59.1,-3.7
+rotation,mild,5 deg,deer,70.7,64.6,-6.1
+rotation,mild,5 deg,dog,56.8,71.9,15.1
+rotation,mild,5 deg,frog,77.8,81.8,4.0
+rotation,mild,5 deg,horse,78.9,83.2,4.3
+rotation,mild,5 deg,ship,84.6,87.6,3.0
+rotation,mild,5 deg,truck,81.0,82.5,1.5
+rotation,medium,15 deg,airplane,67.7,81.2,13.5
+rotation,medium,15 deg,automobile,71.7,87.2,15.5
+rotation,medium,15 deg,bird,57.1,69.8,12.7
+rotation,medium,15 deg,cat,60.0,56.1,-3.9
+rotation,medium,15 deg,deer,66.5,60.2,-6.3
+rotation,medium,15 deg,dog,55.1,70.1,15.0
+rotation,medium,15 deg,frog,79.4,82.2,2.8
+rotation,medium,15 deg,horse,70.9,76.0,5.1
+rotation,medium,15 deg,ship,79.9,82.0,2.1
+rotation,medium,15 deg,truck,73.6,76.9,3.3
+rotation,strong,30 deg,airplane,55.7,71.2,15.5
+rotation,strong,30 deg,automobile,43.6,69.4,25.8
+rotation,strong,30 deg,bird,51.7,63.9,12.2
+rotation,strong,30 deg,cat,52.9,46.2,-6.7
+rotation,strong,30 deg,deer,51.4,40.7,-10.7
+rotation,strong,30 deg,dog,44.8,60.6,15.8
+rotation,strong,30 deg,frog,74.9,75.4,0.5
+rotation,strong,30 deg,horse,39.9,51.9,12.0
+rotation,strong,30 deg,ship,61.8,57.4,-4.4
+rotation,strong,30 deg,truck,43.5,46.6,3.1
+brightness_dark,mild,-0.1,airplane,76.6,84.4,7.8
+brightness_dark,mild,-0.1,automobile,84.9,92.6,7.7
+brightness_dark,mild,-0.1,bird,51.6,66.1,14.5
+brightness_dark,mild,-0.1,cat,59.2,57.4,-1.8
+brightness_dark,mild,-0.1,deer,66.5,61.4,-5.1
+brightness_dark,mild,-0.1,dog,56.5,70.9,14.4
+brightness_dark,mild,-0.1,frog,88.8,87.3,-1.5
+brightness_dark,mild,-0.1,horse,81.8,85.9,4.1
+brightness_dark,mild,-0.1,ship,82.9,83.6,0.7
+brightness_dark,mild,-0.1,truck,86.1,84.4,-1.7
+brightness_dark,medium,-0.25,airplane,72.1,83.3,11.2
+brightness_dark,medium,-0.25,automobile,80.2,87.4,7.2
+brightness_dark,medium,-0.25,bird,42.9,62.7,19.8
+brightness_dark,medium,-0.25,cat,61.0,55.4,-5.6
+brightness_dark,medium,-0.25,deer,55.5,51.9,-3.6
+brightness_dark,medium,-0.25,dog,48.6,66.0,17.4
+brightness_dark,medium,-0.25,frog,79.0,86.3,7.3
+brightness_dark,medium,-0.25,horse,74.4,83.9,9.5
+brightness_dark,medium,-0.25,ship,76.2,78.5,2.3
+brightness_dark,medium,-0.25,truck,71.8,78.8,7.0
+brightness_dark,strong,-0.4,airplane,63.4,77.1,13.7
+brightness_dark,strong,-0.4,automobile,57.5,72.2,14.7
+brightness_dark,strong,-0.4,bird,31.4,57.3,25.9
+brightness_dark,strong,-0.4,cat,63.3,52.2,-11.1
+brightness_dark,strong,-0.4,deer,44.8,39.6,-5.2
+brightness_dark,strong,-0.4,dog,32.1,56.3,24.2
+brightness_dark,strong,-0.4,frog,55.9,74.1,18.2
+brightness_dark,strong,-0.4,horse,54.1,70.0,15.9
+brightness_dark,strong,-0.4,ship,59.4,69.5,10.1
+brightness_dark,strong,-0.4,truck,36.1,56.9,20.8
+brightness_bright,mild,+0.1,airplane,79.7,84.2,4.5
+brightness_bright,mild,+0.1,automobile,79.3,90.7,11.4
+brightness_bright,mild,+0.1,bird,58.0,67.3,9.3
+brightness_bright,mild,+0.1,cat,57.5,60.1,2.6
+brightness_bright,mild,+0.1,deer,71.0,64.6,-6.4
+brightness_bright,mild,+0.1,dog,54.1,69.6,15.5
+brightness_bright,mild,+0.1,frog,83.6,85.0,1.4
+brightness_bright,mild,+0.1,horse,81.0,84.7,3.7
+brightness_bright,mild,+0.1,ship,87.0,87.0,0.0
+brightness_bright,mild,+0.1,truck,82.8,83.3,0.5
+brightness_bright,medium,+0.25,airplane,78.4,85.0,6.6
+brightness_bright,medium,+0.25,automobile,68.6,89.1,20.5
+brightness_bright,medium,+0.25,bird,54.9,65.8,10.9
+brightness_bright,medium,+0.25,cat,60.9,60.1,-0.8
+brightness_bright,medium,+0.25,deer,67.8,63.6,-4.2
+brightness_bright,medium,+0.25,dog,46.4,63.7,17.3
+brightness_bright,medium,+0.25,frog,74.8,81.0,6.2
+brightness_bright,medium,+0.25,horse,75.2,81.5,6.3
+brightness_bright,medium,+0.25,ship,86.9,87.6,0.7
+brightness_bright,medium,+0.25,truck,67.7,79.1,11.4
+brightness_bright,strong,+0.4,airplane,72.0,83.1,11.1
+brightness_bright,strong,+0.4,automobile,46.0,80.3,34.3
+brightness_bright,strong,+0.4,bird,40.8,61.2,20.4
+brightness_bright,strong,+0.4,cat,67.5,61.2,-6.3
+brightness_bright,strong,+0.4,deer,53.6,59.6,6.0
+brightness_bright,strong,+0.4,dog,29.1,52.5,23.4
+brightness_bright,strong,+0.4,frog,57.0,65.3,8.3
+brightness_bright,strong,+0.4,horse,54.4,68.7,14.3
+brightness_bright,strong,+0.4,ship,84.0,82.1,-1.9
+brightness_bright,strong,+0.4,truck,36.5,66.4,29.9
+contrast,mild,x0.7,airplane,73.2,81.7,8.5
+contrast,mild,x0.7,automobile,69.4,87.9,18.5
+contrast,mild,x0.7,bird,57.1,70.4,13.3
+contrast,mild,x0.7,cat,50.0,58.5,8.5
+contrast,mild,x0.7,deer,81.3,67.7,-13.6
+contrast,mild,x0.7,dog,44.2,63.7,19.5
+contrast,mild,x0.7,frog,82.6,83.2,0.6
+contrast,mild,x0.7,horse,70.5,73.1,2.6
+contrast,mild,x0.7,ship,86.9,88.1,1.2
+contrast,mild,x0.7,truck,70.1,76.7,6.6
+contrast,medium,x0.5,airplane,62.1,73.6,11.5
+contrast,medium,x0.5,automobile,41.8,64.7,22.9
+contrast,medium,x0.5,bird,54.1,71.4,17.3
+contrast,medium,x0.5,cat,35.4,54.5,19.1
+contrast,medium,x0.5,deer,83.4,61.0,-22.4
+contrast,medium,x0.5,dog,28.6,49.1,20.5
+contrast,medium,x0.5,frog,64.6,65.8,1.2
+contrast,medium,x0.5,horse,44.1,50.7,6.6
+contrast,medium,x0.5,ship,84.3,85.2,0.9
+contrast,medium,x0.5,truck,34.2,46.7,12.5
+contrast,strong,x0.3,airplane,44.9,58.0,13.1
+contrast,strong,x0.3,automobile,2.8,3.4,0.6
+contrast,strong,x0.3,bird,46.7,68.9,22.2
+contrast,strong,x0.3,cat,15.7,47.3,31.6
+contrast,strong,x0.3,deer,76.9,30.3,-46.6
+contrast,strong,x0.3,dog,9.2,18.1,8.9
+contrast,strong,x0.3,frog,19.6,21.9,2.3
+contrast,strong,x0.3,horse,3.6,6.7,3.1
+contrast,strong,x0.3,ship,79.9,72.2,-7.7
+contrast,strong,x0.3,truck,0.4,0.9,0.5
