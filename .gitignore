@@ -6,11 +6,15 @@ venv/
 __pycache__/
 *.pyc
 
-# Trained models (large binary files - do not commit)
+# Trained models: only the two FINAL models are committed (~4.3 MB each),
+# so results can be reproduced without retraining. Quick-test models and any
+# other .keras/.h5 files stay out of Git.
 saved_models/*
 !saved_models/.gitkeep
 *.keras
 *.h5
+!saved_models/baseline.keras
+!saved_models/augmented.keras
 
 # OS / editor junk
 .DS_Store
