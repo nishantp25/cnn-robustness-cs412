@@ -1,5 +1,5 @@
 {
   "model": "augmented",
-  "clean_test_loss": 0.6468576192855835,
-  "clean_test_accuracy": 0.7847999930381775
+  "clean_test_loss": 0.6663872599601746,
+  "clean_test_accuracy": 0.7797999978065491
 }

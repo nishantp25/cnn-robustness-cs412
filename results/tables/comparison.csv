@@ -1,0 +1,20 @@
+condition,display_name,severity,parameter,n_images,baseline_accuracy,augmented_accuracy,difference,baseline_drop,augmented_drop
+clean,Clean,none,-,10000,74.16,77.98,3.82,0.0,0.0
+gaussian_noise,Gaussian noise,mild,sigma=0.04,10000,70.68,77.17,6.49,3.48,0.81
+gaussian_noise,Gaussian noise,medium,sigma=0.08,10000,59.27,70.16,10.89,14.89,7.82
+gaussian_noise,Gaussian noise,strong,sigma=0.12,10000,45.27,55.95,10.68,28.89,22.03
+gaussian_blur,Gaussian blur,mild,sigma=0.5px,10000,72.18,77.59,5.41,1.98,0.39
+gaussian_blur,Gaussian blur,medium,sigma=1.0px,10000,54.11,62.37,8.26,20.05,15.61
+gaussian_blur,Gaussian blur,strong,sigma=1.5px,10000,36.4,39.85,3.45,37.76,38.13
+rotation,Rotation,mild,5 deg,10000,72.16,77.26,5.1,2.0,0.72
+rotation,Rotation,medium,15 deg,10000,68.19,74.17,5.98,5.97,3.81
+rotation,Rotation,strong,30 deg,10000,52.02,58.33,6.31,22.14,19.65
+brightness_dark,Darker,mild,-0.1,10000,73.49,77.4,3.91,0.67,0.58
+brightness_dark,Darker,medium,-0.25,10000,66.17,73.42,7.25,7.99,4.56
+brightness_dark,Darker,strong,-0.4,10000,49.8,62.52,12.72,24.36,15.46
+brightness_bright,Brighter,mild,+0.1,10000,73.4,77.65,4.25,0.76,0.33
+brightness_bright,Brighter,medium,+0.25,10000,68.16,75.65,7.49,6.0,2.33
+brightness_bright,Brighter,strong,+0.4,10000,54.09,68.04,13.95,20.07,9.94
+contrast,Low contrast,mild,x0.7,10000,68.53,75.1,6.57,5.63,2.88
+contrast,Low contrast,medium,x0.5,10000,53.26,62.27,9.01,20.9,15.71
+contrast,Low contrast,strong,x0.3,10000,29.97,32.77,2.8,44.19,45.21
