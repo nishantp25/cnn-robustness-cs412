@@ -84,7 +84,7 @@ match which test corruption.
 * **Strong low contrast (bottom row):** the diagonal collapses, and each model
   starts dumping images into a few "default" classes. The baseline labels about
   4,150 of the 10,000 images **deer**. The augmented model mostly picks **bird**
-  (about 2,900) and **ship**. Washed-out grey images lose the colour and edge cues
+  (about 2,900), then **cat** and **ship** (about 1,800 and 1,700). Washed-out grey images lose the colour and edge cues
   the network relies on. Vehicles almost disappear: truck is correct only 4 times
   (baseline) and 9 times (augmented) out of 1,000.
 * This also explains a quirk in `per_class_drop.png`: deer seems "robust" for the
